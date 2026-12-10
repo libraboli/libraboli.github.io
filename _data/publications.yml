@@ -1,3 +1,65 @@
+- title: "World-Model-Inspired Flicker State Modeling for Burst Flicker Removal"
+  authors: "Bowen Tang, Tao Wang, Xin Yu, Wenhan Luo, Kaihao Zhang, Bo Li, Min Zhang"
+  venue: "NeurIPS"
+  year: 2026
+  selected: false
+  paper: "https://openreview.net/forum?id=sc5SUE0LJN"
+  note: "Poster."
+
+- title: "Holistic EvoLution via Intrinsic eXchange for Unified Multimodal Models"
+  authors: "Shenghao Dong, Yuhang Yu, Bo Li, Jinwei Chen, Hao Zhang"
+  venue: "NeurIPS"
+  year: 2026
+  selected: false
+  paper: "https://openreview.net/forum?id=qbmMJso3Wa"
+  note: "Poster."
+
+- title: "SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset"
+  authors: "Markus Karmann, Shile Li, Qi Zhang, Peng-Tao Jiang, Bo Li, Puneet K. Dokania, Philip Torr, Onay Urfalioglu"
+  venue: "NeurIPS"
+  year: 2026
+  selected: false
+  paper: "https://openreview.net/forum?id=2xR9SbLJIE"
+  note: "Evaluations and Datasets Track Poster."
+
+- title: "Visual Text Compression as Measure Transport"
+  authors: "Lv Tang, Tianyi Zheng, Yang Liu, Bo Li, Xingyu Li"
+  venue: "NeurIPS"
+  year: 2026
+  selected: false
+  paper: "https://arxiv.org/abs/2605.06708"
+  note: "Poster."
+
+- title: "Opening the Black Box of Classifier-Free Guidance via Information Bottleneck"
+  authors: "Jiayang Gao, Tianyi Zheng, Jiayang Zou, Fengxiang Yang, Luyao Fan, Lv Tang, Bo Li, Jia Wang"
+  venue: "NeurIPS"
+  year: 2026
+  selected: false
+  paper: "https://arxiv.org/abs/2610.13369"
+  note: "Poster."
+
+- title: "PhysRemover: A Unified Framework for Physically Realistic Object Removal"
+  authors: "Dongxu Yue, Weixuan Jin, Yuhang Yu, Bo Li, Qi Wen, Xinrui Chen, Jinwei Chen, Tianyi Zheng, Hao Zhang, Zhihai He, Chun Yuan"
+  venue: "NeurIPS"
+  year: 2026
+  selected: false
+  paper: "https://openreview.net/forum?id=JWm5dYMjFu"
+  note: "Poster."
+
+- title: "C^2FG: Control Classifier-Free Guidance via Score Discrepancy Analysis"
+  authors: "Jiayang Gao, Tianyi Zheng, Jiayang Zou, Fengxiang Yang, Shice Liu, Luyao Fan, Zheyu Zhang, Hao Zhang, Jinwei Chen, Peng-Tao Jiang, Bo Li, Jia Wang"
+  venue: "CVPR"
+  year: 2026
+  selected: false
+  paper: "https://arxiv.org/abs/2603.08155"
+
+- title: "Dual Graph Regularized Deep Unfolding Network for Guided Depth Map Super-resolution"
+  authors: "Zhiwei Zhong, Peilin Chen, Qiangqiang Shen, Bo Li, Shiqi Wang"
+  venue: "CVPR"
+  year: 2026
+  selected: false
+  paper: "https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Dual_Graph_Regularized_Deep_Unfolding_Network_for_Guided_Depth_Map_CVPR_2026_paper.html"
+
 - title: "EditHF-1M: A Million-Scale Rich Human Preference Feedback for Image Editing"
   authors: "Zitong Xu, Huiyu Duan, Zhongpeng Ji, Xinyun Zhang, Yutao Liu, Xiongkuo Min, Ke Gu, Jian Zhang, Shusong Xu, Jinwei Chen, Bo Li, Guangtao Zhai"
   venue: "ECCV"
@@ -171,10 +233,10 @@
   venue: "ICLR"
   year: 2026
   selected: false
-  paper: "https://openreview.net/forum?id=rlvO0YvS1C"
+  paper: "https://openreview.net/forum?id=hYsqBf3Uad"
   code: "https://github.com/vivoCameraResearch/AdaRefSR"
 
-- title: "Towards Photorealistic and Efficient Bokeh Rendering via Diffusion Framework for Mobile Devices"
+- title: "Towards Photorealistic and Efficient Bokeh Rendering via Diffusion Framework"
   authors: "Linxiao Shi, Siming Zheng, Zerong Wang, Hao Zhang, Jinwei Chen, Bo Li, Shifeng Chen, Peng-Tao Jiang"
   venue: "CVPR"
   year: 2026
